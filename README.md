@@ -1,5 +1,5 @@
 # FocusFlow-JS
-# FocusFlow JS
+
 
 A modern JavaScript-only productivity dashboard built with HTML, CSS, and vanilla JavaScript.
 
